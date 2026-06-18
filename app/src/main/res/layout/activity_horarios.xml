@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1565C0"
+        android:padding="16dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Horarios de Atención"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <androidx.cardview.widget.CardView
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Lunes" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="08:00 - 13:00" android:textColor="#555555" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Martes" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="08:00 - 13:00" android:textColor="#555555" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Miércoles" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="08:00 - 16:00" android:textColor="#555555" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Jueves" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="08:00 - 13:00" android:textColor="#555555" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Viernes" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="08:00 - 12:00" android:textColor="#555555" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="⚠ Feriados sin atención"
+                android:textColor="#E65100" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:text="Volver"
+        android:backgroundTint="#1565C0"/>
+
+</LinearLayout>
